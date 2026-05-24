@@ -6,28 +6,33 @@ export default {
   ],
   theme: {
     extend: {
-      colors: {
-        crypto: {
-          bg: '#0B0E17',
-          card: '#151A28',
-          cardHover: '#1E2438',
-          border: '#2A2F3E',
-          green: '#00C49A',
-          red: '#F6465D',
-          yellow: '#F0B90B',
-          blue: '#3773F5',
-        }
-      },
       animation: {
-        'slide-up': 'slideUp 0.3s ease-out',
-        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'float': 'float 3s ease-in-out infinite',
+        'glow': 'glow 2s ease-in-out infinite',
+        'slide-up': 'slideUp 0.5s ease-out',
+        'skill-pulse': 'skillPulse 2s ease-in-out infinite',
       },
       keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        glow: {
+          '0%, 100%': { boxShadow: '0 0 5px rgba(99, 102, 241, 0.5)' },
+          '50%': { boxShadow: '0 0 20px rgba(99, 102, 241, 0.8)' },
+        },
         slideUp: {
-          '0%': { transform: 'translateY(100%)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        skillPulse: {
+          '0%, 100%': { opacity: '1', transform: 'scale(1)' },
+          '50%': { opacity: '0.7', transform: 'scale(1.05)' },
         },
       },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      }
     },
   },
   plugins: [],

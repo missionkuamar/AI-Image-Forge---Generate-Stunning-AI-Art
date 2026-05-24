@@ -3,63 +3,25 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
   body {
-    @apply bg-crypto-bg text-white font-sans antialiased;
-  }
-  
-  ::-webkit-scrollbar {
-    width: 4px;
-    height: 4px;
-  }
-  
-  ::-webkit-scrollbar-track {
-    @apply bg-crypto-card rounded;
-  }
-  
-  ::-webkit-scrollbar-thumb {
-    @apply bg-crypto-border rounded;
-  }
-  
-  ::-webkit-scrollbar-thumb:hover {
-    @apply bg-gray-500;
-  }
-}
-
-@layer components {
-  .glass-effect {
-    backdrop-filter: blur(12px);
-    background: rgba(21, 26, 40, 0.7);
+    @apply bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white;
   }
 }
 
 @layer utilities {
-  /* Responsive text utilities */
-  .text-responsive {
-    @apply text-sm sm:text-base md:text-lg;
+  .text-gradient {
+    @apply bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent;
   }
   
-  /* Hide scrollbar but keep functionality */
-  .no-scrollbar::-webkit-scrollbar {
-    display: none;
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl;
   }
   
-  .no-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-  }
-}
-
-/* Mobile touch optimizations */
-@media (max-width: 640px) {
-  button, 
-  [role="button"],
-  .cursor-pointer {
-    min-height: 44px;
-  }
-  
-  input,
-  select,
-  textarea {
-    font-size: 16px !important; /* Prevents zoom on focus in iOS */
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-lg hover:shadow-indigo-500/30;
   }
 }
