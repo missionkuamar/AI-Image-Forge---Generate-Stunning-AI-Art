@@ -1,27 +1,33 @@
-# 🎵 Harmony Flow - Modern Music Player UI
+# README.md
 
-A beautiful, responsive music player interface inspired by Spotify, built with React, Vite, and Tailwind CSS. Features include playlist management, album cards, wave animation, and localStorage persistence.
+# 🎨 AI Image Forge
 
-![Harmony Flow Preview](https://via.placeholder.com/800x400?text=Harmony+Flow+Music+Player)
+A stunning AI Image Generator UI inspired by Midjourney and DALL·E, built with React, Vite, and TailwindCSS.
+
+![AI Image Forge](https://via.placeholder.com/1200x630/1a1a2e/ffffff?text=AI+Image+Forge)
 
 ## ✨ Features
 
-- 🎨 **Modern UI Design** - Glassmorphism effects with beautiful gradients
-- 📱 **Fully Responsive** - Works perfectly on mobile, tablet, and desktop
-- 💾 **LocalStorage Persistence** - Saves player state (current song, playing status, volume, progress)
-- 🎵 **Wave Animation** - Visualizer that animates when music is playing
-- 📋 **Playlist Management** - Search songs, mark favorites, select tracks
-- 💿 **Album Cards** - 6 featured albums with hover effects
-- 🎮 **Full Player Controls** - Play/Pause, Next, Previous, Volume control, Progress bar
-- ⭐ **Favorites System** - Save your favorite songs locally
-- 🔍 **Search Functionality** - Filter songs in playlist
+- **🎯 Prompt Input** - Enter your imagination and generate stunning visuals
+- **🖼️ Image Grid** - Beautiful responsive masonry-style gallery
+- **⬇️ Download Button** - Save any generated image to your device
+- **✨ Loading Shimmer** - Beautiful skeleton loading animation
+- **💾 Local Storage** - Your creations persist after page refresh
+- **🗑️ Delete & Clear** - Remove individual images or clear entire history
+- **📱 Fully Responsive** - Works perfectly on mobile, tablet, and desktop
+- **🎨 Modern UI** - Glassmorphism, gradients, and smooth animations
 
-## 🛠️ Tech Stack
+## 🚀 Tech Stack
 
 - **React 18** - UI Framework
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Styling
-- **Font Awesome** - Icons
+- **Vite** - Build Tool
+- **TailwindCSS** - Styling
+- **Lucide React** - Icons
 - **LocalStorage API** - Data persistence
 
-## 📁 Project Structure
+## 📦 Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/yourusername/ai-image-generator.git
+cd ai-image-generator
