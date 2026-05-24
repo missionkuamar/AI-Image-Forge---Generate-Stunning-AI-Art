@@ -1,137 +1,59 @@
-# SocialSync Pro - Ultimate Social Media Dashboard
+# SaaS Admin Panel
 
-<div align="center">
+A professional, feature-rich SaaS admin dashboard built with React, Vite, TailwindCSS, and Chart.js. Complete with user management, notifications system, and interactive charts - all data persisted in localStorage.
 
-![SocialSync Pro Banner](https://via.placeholder.com/1200x300/7c3aed/ffffff?text=SocialSync+Pro)
-
-**Enterprise-Grade Social Media Management Platform**
-
-[![React](https://img.shields.io/badge/React-18.2.0-61dafb?logo=react)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.0.8-646cff?logo=vite)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3.0-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-[Features](#features) • [Demo](#demo) • [Installation](#installation) • [Usage](#usage) • [API](#api) • [Contributing](#contributing)
-
-</div>
-
----
-
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Project Structure](#project-structure)
-- [Usage Guide](#usage-guide)
-- [API Reference](#api-reference)
-- [Configuration](#configuration)
-- [Deployment](#deployment)
-- [Contributing](#contributing)
-- [License](#license)
-- [Support](#support)
-
----
-
-## 🚀 Overview
-
-**SocialSync Pro** is a comprehensive, enterprise-grade social media management dashboard that allows you to manage multiple social media platforms from a single, unified interface. With support for 12+ platforms, advanced scheduling, real-time analytics, and a beautiful responsive design, SocialSync Pro is the ultimate tool for social media managers, digital marketers, and content creators.
-
-### Key Highlights
-
-- 🎯 **12+ Social Media Platforms** - Instagram, YouTube, Facebook, Twitter, LinkedIn, TikTok, Pinterest, Snapchat, Telegram, WhatsApp, Discord, Twitch
-- 📅 **Advanced Scheduling** - Schedule posts across multiple platforms simultaneously
-- 📊 **Real-time Analytics** - Track engagement, followers, and performance metrics
-- 🎨 **10+ Content Types** - Text, Image, Video, Carousel, Story, Reel, Poll, Article, Document, Link
-- 🌓 **Dark/Light Mode** - Fully themed interface with system preference detection
-- 💾 **LocalStorage Persistence** - All data persists across browser sessions
-- 📱 **Fully Responsive** - Works perfectly on desktop, tablet, and mobile devices
-
----
+![SaaS Admin Panel](https://img.shields.io/badge/React-18.2.0-blue)
+![Vite](https://img.shields.io/badge/Vite-5.0.8-purple)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3.6-cyan)
+![Chart.js](https://img.shields.io/badge/Chart.js-4.4.0-green)
 
 ## ✨ Features
 
-### Core Features
+### 📊 Dashboard
+- **Interactive Charts**: Real-time growth metrics with Line charts
+- **Statistics Cards**: Key metrics (Total Users, Active Users, Pending Reviews, Notifications)
+- **User Distribution**: Visual breakdown by roles with progress bars
+- **Responsive Layout**: Adapts seamlessly to all screen sizes
 
-| Feature | Description | Status |
-|---------|-------------|--------|
-| **Multi-Platform Posting** | Post to multiple platforms simultaneously | ✅ |
-| **Bulk Scheduling** | Schedule content across all platforms at once | ✅ |
-| **Real-time Analytics** | Live engagement and follower tracking | ✅ |
-| **Activity Timeline** | Track all platform activities in real-time | ✅ |
-| **Content Drafts** | Save and edit posts before publishing | ✅ |
-| **Media Upload** | Drag & drop support for images and videos | ✅ |
-| **Poll Creation** | Create interactive polls for supported platforms | ✅ |
-| **Link Sharing** | Share links with preview support | ✅ |
+### 👥 User Management
+- **CRUD Operations**: Create, Read, Update, Delete users
+- **User Table**: Sortable columns with avatar badges
+- **Status Management**: Active, Inactive, Pending states with color coding
+- **Role Assignment**: Admin, Editor, Member, Viewer roles
+- **Persistent Storage**: All user data saved in localStorage
 
-### Advanced Features
+### 🔔 Notification System
+- **Create Notifications**: Broadcast announcements with different types (Info, Success, Warning)
+- **Notification List**: Chronological display with timestamps
+- **Delete Notifications**: Remove outdated announcements
+- **Type-based Styling**: Different colors and icons for each notification type
 
-- 🔄 **Cross-platform Compatibility** - Automatic content adaptation for each platform
-- 📈 **Growth Charts** - Interactive line/area/bar charts for follower growth
-- 🏷️ **Hashtag Suggestions** - Smart hashtag recommendations
-- ⏰ **Best Time to Post** - AI-powered optimal posting time suggestions
-- 📊 **Engagement Metrics** - Detailed engagement rate analysis
-- 🔔 **Real-time Notifications** - Instant alerts for important activities
-- 💾 **Auto-save** - Automatic saving of drafts
-- 🌐 **PWA Ready** - Install as a progressive web app
+### 🎨 UI/UX
+- **Modern Design**: Clean, professional interface with gradients and shadows
+- **Responsive Sidebar**: Collapsible navigation for mobile devices
+- **Smooth Animations**: Transitions and hover effects
+- **Custom Scrollbars**: Enhanced scrolling experience
+- **Font Awesome Icons**: Comprehensive icon library
 
-### Platform Support Matrix
+## 🚀 Tech Stack
 
-| Platform | Text | Image | Video | Carousel | Story | Reel | Poll | Link |
-|----------|------|-------|-------|----------|-------|------|------|------|
-| Instagram | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| YouTube | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Facebook | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Twitter/X | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| LinkedIn | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| TikTok | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Pinterest | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
-| Snapchat | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Telegram | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| WhatsApp | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Discord | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Twitch | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-- **React 18** - UI Library
-- **Vite** - Build Tool
-- **TailwindCSS** - Styling
-- **Framer Motion** - Animations
-- **Recharts** - Data Visualization
-- **React Router DOM** - Navigation
-- **React Hot Toast** - Notifications
-- **React Icons** - Icon Library
-- **React Dropzone** - File Upload
-- **date-fns** - Date Formatting
-- **uuid** - Unique ID Generation
-
-### State Management
-- **React Context API** - Global State
-- **LocalStorage API** - Data Persistence
-
-### Development Tools
-- **ESLint** - Code Linting
-- **Prettier** - Code Formatting
-- **PostCSS** - CSS Processing
-- **Autoprefixer** - CSS Vendor Prefixing
-
----
+- **Frontend Framework**: React 18
+- **Build Tool**: Vite 5
+- **Styling**: TailwindCSS 3
+- **Charts**: Chart.js 4 with react-chartjs-2
+- **Icons**: Font Awesome 6
+- **State Management**: React Hooks + localStorage
+- **Language**: JavaScript (ES6+)
 
 ## 📦 Installation
 
 ### Prerequisites
-
 - Node.js (v16 or higher)
-- npm (v7 or higher) or yarn (v1.22+)
+- npm or yarn package manager
 
-### Step-by-Step Installation
+### Step-by-Step Setup
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/socialsync-pro.git
-cd socialsync-pro
+git clone https://github.com/yourusername/saas-admin-panel.git
+cd saas-admin-panel
