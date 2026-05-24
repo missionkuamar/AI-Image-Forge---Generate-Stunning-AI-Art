@@ -1,11 +1,24 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        netflix: { red: '#E50914', dark: '#141414', light: '#b3b3b3', cardbg: '#1f1f1f' }
+      },
+      animation: {
+        'scale-slow': 'scale 0.3s ease-in-out',
+        'spin-slow': 'spin 3s linear infinite',
+        'pulse-slow': 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'fade-in': 'fadeIn 0.5s ease-in',
+        'slide-up': 'slideUp 0.4s ease-out'
+      },
+      keyframes: {
+        scale: { '0%': { transform: 'scale(1)' }, '100%': { transform: 'scale(1.05)' } },
+        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        slideUp: { '0%': { transform: 'translateY(20px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } }
+      }
+    }
   },
-  plugins: [],
-}
+  plugins: []
+};
