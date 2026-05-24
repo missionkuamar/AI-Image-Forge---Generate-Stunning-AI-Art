@@ -4,126 +4,20 @@
 
 @layer base {
   body {
-    @apply bg-netflix-dark text-white font-['Inter'] overflow-x-hidden;
+    @apply bg-gradient-to-br from-gray-50 via-gray-100 to-gray-200 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 min-h-screen font-sans;
   }
   
-  ::-webkit-scrollbar {
-    width: 8px;
-    height: 6px;
-  }
-  
-  ::-webkit-scrollbar-track {
-    @apply bg-gray-800;
-  }
-  
-  ::-webkit-scrollbar-thumb {
-    @apply bg-netflix-red rounded-full;
-  }
-  
-  ::-webkit-scrollbar-thumb:hover {
-    @apply bg-red-700;
+  * {
+    @apply transition-colors duration-200;
   }
 }
 
 @layer components {
-  .slider-track {
-    scrollbar-width: thin;
-    scrollbar-color: #E50914 #2f2f2f;
+  .glass-card {
+    @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-lg border border-white/20 dark:border-gray-700/50 rounded-2xl shadow-xl;
   }
   
-  .slider-track::-webkit-scrollbar {
-    height: 6px;
+  .gradient-text {
+    @apply bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent;
   }
-  
-  .slider-track::-webkit-scrollbar-track {
-    @apply bg-gray-800 rounded-full;
-  }
-  
-  .slider-track::-webkit-scrollbar-thumb {
-    @apply bg-netflix-red rounded-full;
-  }
-}
-
-/* Add to existing index.css */
-@layer utilities {
-  .line-clamp-3 {
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  
-  .line-clamp-1 {
-    display: -webkit-box;
-    -webkit-line-clamp: 1;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-}
-
-/* Mobile touch optimizations */
-@media (max-width: 640px) {
-  button, 
-  [role="button"] {
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  
-  .slider-track {
-    scroll-snap-type: x mandatory;
-  }
-  
-  .slider-track > div {
-    scroll-snap-align: start;
-  }
-}
-
-/* Add to your existing index.css */
-
-@keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes scale-slow {
-  from {
-    transform: scale(0.95);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
-
-.animate-fade-in {
-  animation: fade-in 0.3s ease-out;
-}
-
-.animate-scale-slow {
-  animation: scale-slow 0.3s ease-out;
-}
-
-/* Smooth scroll behavior */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Modal scrollbar */
-.max-h-\[90vh\]::-webkit-scrollbar {
-  width: 6px;
-}
-
-.max-h-\[90vh\]::-webkit-scrollbar-track {
-  background: #2f2f2f;
-  border-radius: 10px;
-}
-
-.max-h-\[90vh\]::-webkit-scrollbar-thumb {
-  background: #E50914;
-  border-radius: 10px;
 }
