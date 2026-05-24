@@ -1,59 +1,62 @@
-# SaaS Admin Panel
+# 🚀 CryptoTrader Pro - Advanced Trading Platform
 
-A professional, feature-rich SaaS admin dashboard built with React, Vite, TailwindCSS, and Chart.js. Complete with user management, notifications system, and interactive charts - all data persisted in localStorage.
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![React](https://img.shields.io/badge/React-18.2.0-61dafb)
+![Tailwind](https://img.shields.io/badge/Tailwind-3.4.0-38bdf8)
+![Vite](https://img.shields.io/badge/Vite-5.0.8-646cff)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-![SaaS Admin Panel](https://img.shields.io/badge/React-18.2.0-blue)
-![Vite](https://img.shields.io/badge/Vite-5.0.8-purple)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3.6-cyan)
-![Chart.js](https://img.shields.io/badge/Chart.js-4.4.0-green)
+> A professional-grade cryptocurrency trading interface inspired by Binance, built with modern web technologies.
+
+## 📋 Table of Contents
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#️-tech-stack)
+- [📁 Project Structure](#-project-structure)
+- [🚀 Getting Started](#-getting-started)
+- [📱 Responsive Design](#-responsive-design)
+- [🎯 Timeframe Features](#-timeframe-features)
+- [💾 Local Storage](#-local-storage)
+- [🎨 UI Components](#-ui-components)
+- [📊 Chart Types](#-chart-types)
+- [🔄 Trading Workflow](#-trading-workflow)
+- [📦 Build & Deployment](#-build--deployment)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+
+---
 
 ## ✨ Features
 
-### 📊 Dashboard
-- **Interactive Charts**: Real-time growth metrics with Line charts
-- **Statistics Cards**: Key metrics (Total Users, Active Users, Pending Reviews, Notifications)
-- **User Distribution**: Visual breakdown by roles with progress bars
-- **Responsive Layout**: Adapts seamlessly to all screen sizes
+### Core Features
+- ✅ **Real-time Candlestick Chart** - Interactive trading charts with multiple timeframes
+- ✅ **Live/1D/1W/1M/6M/1Y/5Y** - Complete timeframe selection
+- ✅ **Wallet Management** - Track your USDT and crypto balances
+- ✅ **Buy/Sell Modal** - Instant trade execution
+- ✅ **Market List** - Real-time cryptocurrency prices
+- ✅ **Transaction History** - Complete trade history tracking
+- ✅ **Local Storage Persistence** - Data survives page refresh
+- ✅ **Fully Responsive** - Works on mobile, tablet, and desktop
 
-### 👥 User Management
-- **CRUD Operations**: Create, Read, Update, Delete users
-- **User Table**: Sortable columns with avatar badges
-- **Status Management**: Active, Inactive, Pending states with color coding
-- **Role Assignment**: Admin, Editor, Member, Viewer roles
-- **Persistent Storage**: All user data saved in localStorage
+### Advanced Features
+- 📊 **Interactive Candlestick Chart** with hover tooltips
+- 💰 **Portfolio Tracker** with percentage allocation
+- 🔄 **Real-time Price Updates**
+- 🎨 **Dark Theme** - Professional trading interface
+- 📱 **Touch Optimized** - Perfect for mobile trading
+- 🔒 **Balance Privacy** - Toggle visibility of balances
 
-### 🔔 Notification System
-- **Create Notifications**: Broadcast announcements with different types (Info, Success, Warning)
-- **Notification List**: Chronological display with timestamps
-- **Delete Notifications**: Remove outdated announcements
-- **Type-based Styling**: Different colors and icons for each notification type
+---
 
-### 🎨 UI/UX
-- **Modern Design**: Clean, professional interface with gradients and shadows
-- **Responsive Sidebar**: Collapsible navigation for mobile devices
-- **Smooth Animations**: Transitions and hover effects
-- **Custom Scrollbars**: Enhanced scrolling experience
-- **Font Awesome Icons**: Comprehensive icon library
+## 🛠️ Tech Stack
 
-## 🚀 Tech Stack
+| Technology | Version | Purpose |
+|------------|---------|---------|
+| **React** | 18.2.0 | Frontend framework |
+| **Vite** | 5.0.8 | Build tool & dev server |
+| **Tailwind CSS** | 3.4.0 | Styling & responsive design |
+| **Lightweight Charts** | 3.8.0 | Candlestick charting library |
+| **Local Storage** | - | Data persistence |
 
-- **Frontend Framework**: React 18
-- **Build Tool**: Vite 5
-- **Styling**: TailwindCSS 3
-- **Charts**: Chart.js 4 with react-chartjs-2
-- **Icons**: Font Awesome 6
-- **State Management**: React Hooks + localStorage
-- **Language**: JavaScript (ES6+)
+---
 
-## 📦 Installation
-
-### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn package manager
-
-### Step-by-Step Setup
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/saas-admin-panel.git
-cd saas-admin-panel
+## 📁 Project Structure

@@ -1,61 +1,33 @@
-import React from 'react'
-import StatsCard from '../components/dashboard/StatsCard'
-import GrowthChart from '../components/dashboard/GrowthChart'
-import UserDistribution from '../components/dashboard/UserDistribution'
-import { loadUsers, loadNotifications } from '../utils/storage'
+import React, { useState } from 'react'
+import WalletCard from '../components/Wallet/WalletCard'
+import MarketList from '../components/MarketList/MarketList'
+import TransactionHistory from '../components/TransactionHistory/TransactionHistory'
+import { useWallet } from '../hooks/useLocalStorage'
 
 const Dashboard = () => {
-  const users = loadUsers()
-  const notifications = loadNotifications()
-  
-  const totalUsers = users.length
-  const activeUsers = users.filter(u => u.status === 'active').length
-  const pendingUsers = users.filter(u => u.status === 'pending').length
-  const totalNotifs = notifications.length
+  const { wallet, transactions } = useWallet()
+  const [selectedPair, setSelectedPair] = useState('BTC/USDT')
 
   return (
-    <div className="space-y-6 animate-fade-in">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <StatsCard 
-          title="Total Users" 
-          value={totalUsers} 
-          icon="fas fa-users"
-          iconBg="bg-indigo-100"
-          iconColor="text-indigo-600"
-          trend="+12%"
-        />
-        <StatsCard 
-          title="Active Now" 
-          value={activeUsers} 
-          icon="fas fa-user-check"
-          iconBg="bg-emerald-100"
-          iconColor="text-emerald-600"
-          trend="+8%"
-        />
-        <StatsCard 
-          title="Pending Reviews" 
-          value={pendingUsers} 
-          icon="fas fa-hourglass-half"
-          iconBg="bg-amber-100"
-          iconColor="text-amber-600"
-        />
-        <StatsCard 
-          title="Total Notifications" 
-          value={totalNotifs} 
-          icon="fas fa-bell"
-          iconBg="bg-sky-100"
-          iconColor="text-sky-600"
-          trend="+5%"
-        />
+    <div className="max-w-7xl mx-auto p-4">
+      <div className="mb-6">
+        <h1 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-crypto-yellow to-crypto-blue bg-clip-text text-transparent">
+          Dashboard
+        </h1>
+        <p className="text-gray-400 text-sm mt-1">Welcome back! Here's your portfolio overview</p>
       </div>
       
-      <div className="grid lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="lg:col-span-1">
+          <WalletCard wallet={wallet} />
+        </div>
         <div className="lg:col-span-2">
-          <GrowthChart />
+          <MarketList onSelectPair={setSelectedPair} selectedPair={selectedPair} />
         </div>
-        <div>
-          <UserDistribution users={users} />
-        </div>
+      </div>
+      
+      <div className="mt-6">
+        <TransactionHistory transactions={transactions.slice(0, 5)} title="Recent Transactions" />
       </div>
     </div>
   )

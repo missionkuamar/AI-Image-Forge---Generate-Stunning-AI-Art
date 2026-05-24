@@ -4,25 +4,62 @@
 
 @layer base {
   body {
-    @apply bg-slate-50 font-sans antialiased;
+    @apply bg-crypto-bg text-white font-sans antialiased;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-crypto-card rounded;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-crypto-border rounded;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
   }
 }
 
 @layer components {
-  .custom-scroll::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
+  .glass-effect {
+    backdrop-filter: blur(12px);
+    background: rgba(21, 26, 40, 0.7);
+  }
+}
+
+@layer utilities {
+  /* Responsive text utilities */
+  .text-responsive {
+    @apply text-sm sm:text-base md:text-lg;
   }
   
-  .custom-scroll::-webkit-scrollbar-track {
-    @apply bg-slate-100 rounded-full;
+  /* Hide scrollbar but keep functionality */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
   
-  .custom-scroll::-webkit-scrollbar-thumb {
-    @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Mobile touch optimizations */
+@media (max-width: 640px) {
+  button, 
+  [role="button"],
+  .cursor-pointer {
+    min-height: 44px;
   }
   
-  .stat-card {
-    @apply transition-all duration-200 hover:-translate-y-1 hover:shadow-lg;
+  input,
+  select,
+  textarea {
+    font-size: 16px !important; /* Prevents zoom on focus in iOS */
   }
 }
